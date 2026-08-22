@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Detalles Especiales | Catálogo</title>
+
+    <meta
+      name="description"
+      content="Catálogo de ramos, flores, peluches y detalles especiales."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="icon" href="img/ramo-rossas.jpg" type="image/jpeg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+      <div class="header-container">
+        <a href="#" class="logo">
+          <span class="logo-icon">♡</span>
+
+          <div>
+            <strong>Detalles</strong>
+            <small>Especiales</small>
+          </div>
+        </a>
+
+        <nav class="navigation">
+          <a href="#inicio">Inicio</a>
+          <a href="#catalogo">Catálogo</a>
+          <a href="#nosotros">Nosotros</a>
+        </nav>
+
+        <button class="mobile-menu" id="mobileMenu">☰</button>
+      </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <span class="hero-label"> ✨ DETALLES QUE EMOCIONAN </span>
+
+        <h1>
+          Regala momentos
+          <span>inolvidables</span>
+        </h1>
+
+        <p>
+          Ramos, flores, peluches y detalles personalizados preparados
+          especialmente para esa persona especial.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#catalogo" class="btn-primary"> Ver catálogo </a>
+
+          <button class="btn-whatsapp" onclick="contactarWhatsAppGeneral()">
+            <i
+              class="fa-brands fa-whatsapp whatsapp-icon"
+              aria-hidden="true"
+            ></i>
+            Consultar por WhatsApp
+          </button>
+        </div>
+
+        <div class="hero-badges">
+          <div>
+            <strong>+40</strong>
+            <span>detalles</span>
+          </div>
+          <div>
+            <strong>24h</strong>
+            <span>atención</span>
+          </div>
+          <div>
+            <strong>100%</strong>
+            <span>personalizados</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Galería de detalles">
+        <div class="visual-card visual-main">
+          <img src="img/ramo-rosas.jpg" alt="Ramo de rosas" />
+        </div>
+        <div class="visual-card visual-small">
+          <img src="img/caja-romantica.jpg" alt="Caja romántica" />
+        </div>
+        <div class="visual-card visual-small">
+          <img src="img/caja-peluche.jpg" alt="Caja con peluche" />
+        </div>
+        <div class="visual-card visual-small">
+          <img src="img/detalle-especial.jpg" alt="Detalle especial" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CATEGORÍAS ================= -->
+
+    <section class="categories">
+      <div class="category-title">
+        <span>ENCUENTRA EL DETALLE PERFECTO</span>
+
+        <h2>¿Qué estás buscando?</h2>
+      </div>
+
+      <div class="category-list">
+        <button class="category active" data-category="todos">
+          <span>🌸</span>
+          Todos
+        </button>
+
+        <button class="category" data-category="ramos">
+          <span>💐</span>
+          Ramos
+        </button>
+
+        <button class="category" data-category="peluches">
+          <span>🧸</span>
+          Peluches
+        </button>
+
+        <button class="category" data-category="cajas">
+          <span>🎁</span>
+          Cajas
+        </button>
+
+        <button class="category" data-category="especiales">
+          <span>💝</span>
+          Especiales
+        </button>
+      </div>
+    </section>
+
+    <!-- ================= CATÁLOGO ================= -->
+
+    <main class="catalog" id="catalogo">
+      <div class="catalog-header">
+        <div>
+          <span>CATÁLOGO</span>
+
+          <h2>Nuestros detalles</h2>
+        </div>
+
+        <p>
+          Elige tu favorito y escríbenos directamente para realizar tu pedido.
+        </p>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- Las tarjetas se generan con JavaScript -->
+      </div>
+    </main>
+
+    <!-- ================= NOSOTROS ================= -->
+
+    <section class="about" id="nosotros">
+      <div class="about-container">
+        <div class="about-icon">♡</div>
+
+        <div>
+          <span>HECHO CON AMOR</span>
+
+          <h2>Un detalle puede decirlo todo</h2>
+
+          <p>
+            Creamos detalles especiales para cumpleaños, aniversarios,
+            sorpresas, fechas importantes y cualquier momento que quieras
+            convertir en un recuerdo inolvidable.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+      <div class="footer-content">
+        <div>
+          <strong>Detalles Especiales</strong>
+
+          <p>Regalos preparados con amor.</p>
+        </div>
+
+        <div class="footer-contact">
+          <strong>¿Quieres hacer un pedido?</strong>
+
+          <button onclick="contactarWhatsAppGeneral()">
+            💬 Escríbenos por WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © 2026 Detalles Especiales · Todos los derechos reservados
+      </div>
+    </footer>
+
+    <!-- ================= BOTÓN FLOTANTE ================= -->
+
+    <button
+      class="floating-whatsapp"
+      onclick="contactarWhatsAppGeneral()"
+      aria-label="Contactar por WhatsApp"
+    >
+      <i class="fa-brands fa-whatsapp whatsapp-icon" aria-hidden="true"></i>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
